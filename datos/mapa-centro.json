@@ -1,0 +1,17 @@
+{
+  "nombre": "centro",
+  "descripcion": "Sector urbano ficticio de 11x10 celdas: tres calles horizontales, tres calles verticales y cuatro manzanas de edificios. Cada celda de calle tiene un sentido preferente de circulación, indicado con ^ v < >.",
+  "celdas": [
+    ">>>>>>>>>>",
+    "^###v####^",
+    "^###v####^",
+    "^###v####^",
+    "^###v####^",
+    "<<<<<<<<<<",
+    "^###v####^",
+    "^###v####^",
+    "^###v####^",
+    "^###v####^",
+    ">>>>>>>>>>"
+  ]
+}

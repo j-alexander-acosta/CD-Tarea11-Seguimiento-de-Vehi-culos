@@ -1,0 +1,327 @@
+{
+ "mapa": "centro",
+ "descripcion": "Veintinueve instantes en el sector centro: nuestro vehículo recorre la calle norte, baja por la oriente, cruza la central y sale por la poniente, mientras el otro vehículo circula por su cuenta.",
+ "semilla": 2026,
+ "sonar_std": 20.0,
+ "pasos": [
+  {
+   "agente": [
+    15.0,
+    15.0
+   ],
+   "observacion": 259.18518,
+   "verdad": [
+    7,
+    4
+   ]
+  },
+  {
+   "agente": [
+    45.0,
+    15.0
+   ],
+   "observacion": 272.402995,
+   "verdad": [
+    8,
+    4
+   ]
+  },
+  {
+   "agente": [
+    75.0,
+    15.0
+   ],
+   "observacion": 287.948722,
+   "verdad": [
+    9,
+    4
+   ]
+  },
+  {
+   "agente": [
+    105.0,
+    15.0
+   ],
+   "observacion": 310.042678,
+   "verdad": [
+    10,
+    4
+   ]
+  },
+  {
+   "agente": [
+    135.0,
+    15.0
+   ],
+   "observacion": 306.74137,
+   "verdad": [
+    10,
+    5
+   ]
+  },
+  {
+   "agente": [
+    165.0,
+    15.0
+   ],
+   "observacion": 276.850503,
+   "verdad": [
+    10,
+    6
+   ]
+  },
+  {
+   "agente": [
+    195.0,
+    15.0
+   ],
+   "observacion": 301.667612,
+   "verdad": [
+    10,
+    7
+   ]
+  },
+  {
+   "agente": [
+    225.0,
+    15.0
+   ],
+   "observacion": 273.420136,
+   "verdad": [
+    10,
+    7
+   ]
+  },
+  {
+   "agente": [
+    255.0,
+    15.0
+   ],
+   "observacion": 328.280763,
+   "verdad": [
+    10,
+    8
+   ]
+  },
+  {
+   "agente": [
+    285.0,
+    15.0
+   ],
+   "observacion": 323.61718,
+   "verdad": [
+    10,
+    9
+   ]
+  },
+  {
+   "agente": [
+    285.0,
+    45.0
+   ],
+   "observacion": 258.050398,
+   "verdad": [
+    10,
+    9
+   ]
+  },
+  {
+   "agente": [
+    285.0,
+    75.0
+   ],
+   "observacion": 182.301115,
+   "verdad": [
+    9,
+    9
+   ]
+  },
+  {
+   "agente": [
+    285.0,
+    105.0
+   ],
+   "observacion": 195.673366,
+   "verdad": [
+    8,
+    9
+   ]
+  },
+  {
+   "agente": [
+    285.0,
+    135.0
+   ],
+   "observacion": 114.204555,
+   "verdad": [
+    8,
+    9
+   ]
+  },
+  {
+   "agente": [
+    285.0,
+    165.0
+   ],
+   "observacion": 112.05961,
+   "verdad": [
+    9,
+    9
+   ]
+  },
+  {
+   "agente": [
+    255.0,
+    165.0
+   ],
+   "observacion": 94.188782,
+   "verdad": [
+    8,
+    9
+   ]
+  },
+  {
+   "agente": [
+    225.0,
+    165.0
+   ],
+   "observacion": 79.067345,
+   "verdad": [
+    7,
+    9
+   ]
+  },
+  {
+   "agente": [
+    195.0,
+    165.0
+   ],
+   "observacion": 148.626472,
+   "verdad": [
+    8,
+    9
+   ]
+  },
+  {
+   "agente": [
+    165.0,
+    165.0
+   ],
+   "observacion": 146.042685,
+   "verdad": [
+    8,
+    9
+   ]
+  },
+  {
+   "agente": [
+    135.0,
+    165.0
+   ],
+   "observacion": 172.835706,
+   "verdad": [
+    8,
+    9
+   ]
+  },
+  {
+   "agente": [
+    105.0,
+    165.0
+   ],
+   "observacion": 171.923561,
+   "verdad": [
+    7,
+    9
+   ]
+  },
+  {
+   "agente": [
+    75.0,
+    165.0
+   ],
+   "observacion": 221.604105,
+   "verdad": [
+    6,
+    9
+   ]
+  },
+  {
+   "agente": [
+    45.0,
+    165.0
+   ],
+   "observacion": 257.682388,
+   "verdad": [
+    5,
+    9
+   ]
+  },
+  {
+   "agente": [
+    15.0,
+    165.0
+   ],
+   "observacion": 285.877347,
+   "verdad": [
+    5,
+    9
+   ]
+  },
+  {
+   "agente": [
+    15.0,
+    195.0
+   ],
+   "observacion": 197.3429,
+   "verdad": [
+    5,
+    8
+   ]
+  },
+  {
+   "agente": [
+    15.0,
+    225.0
+   ],
+   "observacion": 220.915185,
+   "verdad": [
+    5,
+    7
+   ]
+  },
+  {
+   "agente": [
+    15.0,
+    255.0
+   ],
+   "observacion": 221.680945,
+   "verdad": [
+    5,
+    6
+   ]
+  },
+  {
+   "agente": [
+    15.0,
+    285.0
+   ],
+   "observacion": 181.880314,
+   "verdad": [
+    5,
+    5
+   ]
+  },
+  {
+   "agente": [
+    15.0,
+    315.0
+   ],
+   "observacion": 193.769059,
+   "verdad": [
+    5,
+    4
+   ]
+  }
+ ]
+}

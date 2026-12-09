@@ -1,0 +1,3 @@
+# Esta tarea corre con la biblioteca estándar de Python 3: no hay
+# dependencias externas que instalar. El archivo se mantiene para que el
+# entorno de corrección sea explícito y reproducible.

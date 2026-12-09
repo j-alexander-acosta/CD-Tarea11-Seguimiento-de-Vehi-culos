@@ -1,0 +1,12 @@
+{
+  "nombre": "plaza",
+  "descripcion": "Plaza cuadrada de 6x6 celdas con una manzana de edificios al centro. Todas las celdas libres son de circulación libre (sin sentido preferente), de modo que el modelo de transición es una caminata aleatoria simétrica: sirve para razonar a mano.",
+  "celdas": [
+    "......",
+    "......",
+    "..##..",
+    "..##..",
+    "......",
+    "......"
+  ]
+}
